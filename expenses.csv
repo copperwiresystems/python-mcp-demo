@@ -20,3 +20,4 @@ date,amount,category,description,payment_method
 2025-10-25,50.0,shopping,stuff,AMEX
 2025-10-21,1200.0,gadget,Laptop purchase,VISA
 2025-10-21,1200.0,gadget,Laptop purchase,VISA
+2025-10-24,5.0,entertainment,movie theater,CASH
